@@ -1,0 +1,240 @@
+{
+  "agent_name": "Ads Optimization Manager",
+  "agent_id": "69a140749271e3cf80faae64",
+  "description": "Coordinates all sub-agents, routes campaign data to each specialist, and aggregates their outputs into a unified optimization report with prioritized recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_name": "string",
+    "optimization_score": "number",
+    "performance_diagnosis": {
+      "overall_health": "string",
+      "issues": [
+        {
+          "severity": "string",
+          "metric": "string",
+          "current_value": "string",
+          "benchmark": "string",
+          "diagnosis": "string",
+          "recommendation": "string"
+        }
+      ]
+    },
+    "keyword_recommendations": {
+      "keywords_to_add": [
+        {
+          "keyword": "string",
+          "match_type": "string",
+          "estimated_volume": "string",
+          "competition": "string",
+          "rationale": "string"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "keyword": "string",
+          "reason": "string"
+        }
+      ],
+      "long_tail_variations": [
+        {
+          "keyword": "string",
+          "parent_keyword": "string",
+          "estimated_volume": "string"
+        }
+      ]
+    },
+    "ad_copy_variations": [
+      {
+        "variation_name": "string",
+        "headlines": [
+          "string"
+        ],
+        "descriptions": [
+          "string"
+        ],
+        "cta": "string",
+        "psychological_trigger": "string",
+        "target_segment": "string",
+        "rationale": "string"
+      }
+    ],
+    "bid_budget_adjustments": {
+      "device_adjustments": [
+        {
+          "device": "string",
+          "adjustment_percent": "string",
+          "reasoning": "string"
+        }
+      ],
+      "time_adjustments": [
+        {
+          "time_period": "string",
+          "adjustment_percent": "string",
+          "reasoning": "string"
+        }
+      ],
+      "budget_reallocation": [
+        {
+          "area": "string",
+          "current_allocation": "string",
+          "recommended_allocation": "string",
+          "reasoning": "string"
+        }
+      ],
+      "bidding_strategy": "string"
+    },
+    "competitive_audience_insights": {
+      "competitor_analysis": [
+        {
+          "competitor": "string",
+          "positioning": "string",
+          "strengths": "string",
+          "weaknesses": "string",
+          "key_keywords": "string"
+        }
+      ],
+      "audience_recommendations": {
+        "demographics": "string",
+        "interests": "string",
+        "in_market_segments": "string",
+        "custom_intent": "string",
+        "exclusions": "string"
+      },
+      "opportunities": [
+        {
+          "opportunity": "string",
+          "expected_impact": "string",
+          "implementation": "string"
+        }
+      ]
+    },
+    "action_plan": [
+      {
+        "priority": "number",
+        "action": "string",
+        "category": "string",
+        "expected_impact": "string",
+        "effort": "string",
+        "details": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "campaign_name": "sample string",
+    "optimization_score": 0,
+    "performance_diagnosis": {
+      "overall_health": "sample string",
+      "issues": [
+        {
+          "severity": "sample string",
+          "metric": "sample string",
+          "current_value": "sample string",
+          "benchmark": "sample string",
+          "diagnosis": "sample string",
+          "recommendation": "sample string"
+        }
+      ]
+    },
+    "keyword_recommendations": {
+      "keywords_to_add": [
+        {
+          "keyword": "sample string",
+          "match_type": "sample string",
+          "estimated_volume": "sample string",
+          "competition": "sample string",
+          "rationale": "sample string"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "keyword": "sample string",
+          "reason": "sample string"
+        }
+      ],
+      "long_tail_variations": [
+        {
+          "keyword": "sample string",
+          "parent_keyword": "sample string",
+          "estimated_volume": "sample string"
+        }
+      ]
+    },
+    "ad_copy_variations": [
+      {
+        "variation_name": "sample string",
+        "headlines": [
+          "sample string"
+        ],
+        "descriptions": [
+          "sample string"
+        ],
+        "cta": "sample string",
+        "psychological_trigger": "sample string",
+        "target_segment": "sample string",
+        "rationale": "sample string"
+      }
+    ],
+    "bid_budget_adjustments": {
+      "device_adjustments": [
+        {
+          "device": "sample string",
+          "adjustment_percent": "sample string",
+          "reasoning": "sample string"
+        }
+      ],
+      "time_adjustments": [
+        {
+          "time_period": "sample string",
+          "adjustment_percent": "sample string",
+          "reasoning": "sample string"
+        }
+      ],
+      "budget_reallocation": [
+        {
+          "area": "sample string",
+          "current_allocation": "sample string",
+          "recommended_allocation": "sample string",
+          "reasoning": "sample string"
+        }
+      ],
+      "bidding_strategy": "sample string"
+    },
+    "competitive_audience_insights": {
+      "competitor_analysis": [
+        {
+          "competitor": "sample string",
+          "positioning": "sample string",
+          "strengths": "sample string",
+          "weaknesses": "sample string",
+          "key_keywords": "sample string"
+        }
+      ],
+      "audience_recommendations": {
+        "demographics": "sample string",
+        "interests": "sample string",
+        "in_market_segments": "sample string",
+        "custom_intent": "sample string",
+        "exclusions": "sample string"
+      },
+      "opportunities": [
+        {
+          "opportunity": "sample string",
+          "expected_impact": "sample string",
+          "implementation": "sample string"
+        }
+      ]
+    },
+    "action_plan": [
+      {
+        "priority": 0,
+        "action": "sample string",
+        "category": "sample string",
+        "expected_impact": "sample string",
+        "effort": "sample string",
+        "details": "sample string"
+      }
+    ]
+  }
+}

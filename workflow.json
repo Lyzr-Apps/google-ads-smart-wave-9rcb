@@ -1,0 +1,137 @@
+{
+  "workflow": {
+    "name": "Google Ads Optimizer",
+    "description": "Manager-subagent workflow that coordinates 5 specialist agents to analyze Google Ads campaigns and produce comprehensive optimization reports.",
+    "pattern": "manager-subagent",
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Campaign Data Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Ads Optimization Manager",
+        "nodeCategory": "agent",
+        "agent_id": "69a140749271e3cf80faae64"
+      },
+      {
+        "id": "performance_agent",
+        "type": "Agent",
+        "label": "Performance Analyst Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a1404e356416effea7bfd2"
+      },
+      {
+        "id": "keyword_agent",
+        "type": "Agent",
+        "label": "Keyword Strategy Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a1404f1eb70a9edc5f0806"
+      },
+      {
+        "id": "adcopy_agent",
+        "type": "Agent",
+        "label": "Ad Copy Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a1404fc0a138d51faf500f"
+      },
+      {
+        "id": "bid_budget_agent",
+        "type": "Agent",
+        "label": "Bid & Budget Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a1404f9269691e865486a8"
+      },
+      {
+        "id": "competitive_agent",
+        "type": "Agent",
+        "label": "Competitive Intelligence Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a1404f1eb70a9edc5f0808"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Optimization Report",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "performance_agent" },
+      { "source": "manager_agent", "target": "keyword_agent" },
+      { "source": "manager_agent", "target": "adcopy_agent" },
+      { "source": "manager_agent", "target": "bid_budget_agent" },
+      { "source": "manager_agent", "target": "competitive_agent" },
+      { "source": "manager_agent", "target": "output_node" }
+    ]
+  },
+  "agents": {
+    "manager": {
+      "agent_id": "69a140749271e3cf80faae64",
+      "name": "Ads Optimization Manager",
+      "role": "Senior Google Ads Strategist and Campaign Optimization Director",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "managed_agents": [
+        "69a1404e356416effea7bfd2",
+        "69a1404f1eb70a9edc5f0806",
+        "69a1404fc0a138d51faf500f",
+        "69a1404f9269691e865486a8",
+        "69a1404f1eb70a9edc5f0808"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "69a1404e356416effea7bfd2",
+        "name": "Performance Analyst Agent",
+        "role": "Google Ads Performance Analyst",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "agent_id": "69a1404f1eb70a9edc5f0806",
+        "name": "Keyword Strategy Agent",
+        "role": "PPC Keyword Research Specialist",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "agent_id": "69a1404fc0a138d51faf500f",
+        "name": "Ad Copy Agent",
+        "role": "Conversion-Focused Ad Copywriter",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.7,
+        "top_p": 0.95
+      },
+      {
+        "agent_id": "69a1404f9269691e865486a8",
+        "name": "Bid and Budget Agent",
+        "role": "Google Ads Bid Strategy and Budget Optimization Specialist",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "agent_id": "69a1404f1eb70a9edc5f0808",
+        "name": "Competitive Intelligence Agent",
+        "role": "Competitive Intelligence and Audience Targeting Analyst",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.3,
+        "top_p": 1
+      }
+    ]
+  }
+}

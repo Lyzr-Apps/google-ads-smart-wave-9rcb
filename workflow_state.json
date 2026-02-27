@@ -1,0 +1,38 @@
+{
+  "project": "Google Ads Optimizer",
+  "pattern": "manager-subagent",
+  "created_at": "2026-02-27",
+  "agent_ids": {
+    "manager": "69a140749271e3cf80faae64",
+    "performance_analyst": "69a1404e356416effea7bfd2",
+    "keyword_strategy": "69a1404f1eb70a9edc5f0806",
+    "ad_copy": "69a1404fc0a138d51faf500f",
+    "bid_budget": "69a1404f9269691e865486a8",
+    "competitive_intelligence": "69a1404f1eb70a9edc5f0808"
+  },
+  "primary_agent_id": "69a140749271e3cf80faae64",
+  "all_agent_ids": [
+    "69a140749271e3cf80faae64",
+    "69a1404e356416effea7bfd2",
+    "69a1404f1eb70a9edc5f0806",
+    "69a1404fc0a138d51faf500f",
+    "69a1404f9269691e865486a8",
+    "69a1404f1eb70a9edc5f0808"
+  ],
+  "response_schemas": [
+    "response_schemas/ads_optimization_manager_response.json",
+    "response_schemas/performance_analyst_agent_response.json",
+    "response_schemas/keyword_strategy_agent_response.json",
+    "response_schemas/ad_copy_agent_response.json",
+    "response_schemas/bid_and_budget_agent_response.json",
+    "response_schemas/competitive_intelligence_agent_response.json"
+  ],
+  "capabilities": {
+    "voice": false,
+    "image_output": false,
+    "file_output": false,
+    "knowledge_base": false,
+    "tools": false,
+    "scheduler": false
+  }
+}
